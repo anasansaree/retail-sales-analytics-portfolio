@@ -1,0 +1,36 @@
+table order_items
+
+	column order_item_id
+		dataType: string
+		summarizeBy: none
+		sourceColumn: order_item_id
+
+	column order_id
+		dataType: string
+		summarizeBy: none
+		sourceColumn: order_id
+
+	column product_id
+		dataType: string
+		summarizeBy: none
+		sourceColumn: product_id
+
+	column quantity
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: quantity
+
+	column unit_price
+		dataType: double
+		summarizeBy: none
+		sourceColumn: unit_price
+
+	partition order_items = m
+		mode: import
+		source =
+				let
+				    Source = PostgreSQL.Database(Server, Database),
+				    Data = Source{[Schema="public", Item="order_items"]}[Data],
+				    Typed = Table.TransformColumnTypes(Data, {{"order_item_id", type text}, {"order_id", type text}, {"product_id", type text}, {"quantity", Int64.Type}, {"unit_price", type number}})
+				in
+				    Typed

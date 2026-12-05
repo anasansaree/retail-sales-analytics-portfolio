@@ -1,0 +1,121 @@
+product_id,product_name,category,unit_price,cost_price
+P001,Earbuds Basic,Electronics,1540,1181.73
+P002,Earbuds Plus,Electronics,1330,883.77
+P003,Earbuds Pro,Electronics,1510,1085.95
+P004,Earbuds Max,Electronics,2070,1587.63
+P005,Smartwatch Basic,Electronics,2950,1994.1
+P006,Smartwatch Plus,Electronics,3310,2340.85
+P007,Smartwatch Pro,Electronics,3560,2680.56
+P008,Smartwatch Max,Electronics,4930,3593.13
+P009,Power Bank Basic,Electronics,2150,1531.55
+P010,Power Bank Plus,Electronics,2310,1650.04
+P011,Power Bank Pro,Electronics,640,442.17
+P012,Power Bank Max,Electronics,4940,3800.38
+P013,Speaker Basic,Electronics,720,558.18
+P014,Speaker Plus,Electronics,4060,2690.63
+P015,Speaker Pro,Electronics,4610,3563.69
+P016,Speaker Max,Electronics,3330,2508.21
+P017,Keyboard Basic,Electronics,2000,1456.66
+P018,Keyboard Plus,Electronics,3790,2755.55
+P019,Keyboard Pro,Electronics,1870,1378.54
+P020,Keyboard Max,Electronics,4270,3239.68
+P021,Mouse Basic,Electronics,1090,777.95
+P022,Mouse Plus,Electronics,670,492.65
+P023,Mouse Pro,Electronics,1590,1223.63
+P024,Mouse Max,Electronics,3280,2324.05
+P025,T-Shirt Basic,Fashion,2270,1125.14
+P026,T-Shirt Plus,Fashion,550,267.12
+P027,T-Shirt Pro,Fashion,1870,1032.9
+P028,T-Shirt Max,Fashion,900,487.47
+P029,Jeans Basic,Fashion,400,203.12
+P030,Jeans Plus,Fashion,2070,1132.59
+P031,Jeans Pro,Fashion,2850,1513.44
+P032,Jeans Max,Fashion,1550,749.34
+P033,Kurta Basic,Fashion,1040,577.41
+P034,Kurta Plus,Fashion,1870,947.92
+P035,Kurta Pro,Fashion,970,473.22
+P036,Kurta Max,Fashion,2330,1194.61
+P037,Sneakers Basic,Fashion,2830,1460.86
+P038,Sneakers Plus,Fashion,2510,1227.98
+P039,Sneakers Pro,Fashion,710,355.8
+P040,Sneakers Max,Fashion,820,458.93
+P041,Jacket Basic,Fashion,2480,1258.32
+P042,Jacket Plus,Fashion,1700,888.7
+P043,Jacket Pro,Fashion,1940,944.82
+P044,Jacket Max,Fashion,1240,602.08
+P045,Backpack Basic,Fashion,2780,1423.27
+P046,Backpack Plus,Fashion,2260,1254.33
+P047,Backpack Pro,Fashion,1140,553.71
+P048,Backpack Max,Fashion,1210,646.41
+P049,Mixer Basic,Home & Kitchen,2100,1213.45
+P050,Mixer Plus,Home & Kitchen,470,300.7
+P051,Mixer Pro,Home & Kitchen,3000,1743.79
+P052,Mixer Max,Home & Kitchen,3220,1947.07
+P053,Cookware Set Basic,Home & Kitchen,460,277.62
+P054,Cookware Set Plus,Home & Kitchen,2980,1784.4
+P055,Cookware Set Pro,Home & Kitchen,2030,1214.23
+P056,Cookware Set Max,Home & Kitchen,1790,1088.78
+P057,Bedsheet Basic,Home & Kitchen,1680,1039.88
+P058,Bedsheet Plus,Home & Kitchen,1930,1120.49
+P059,Bedsheet Pro,Home & Kitchen,1300,758.17
+P060,Bedsheet Max,Home & Kitchen,2490,1524.73
+P061,Lamp Basic,Home & Kitchen,2750,1592.5
+P062,Lamp Plus,Home & Kitchen,1510,888.32
+P063,Lamp Pro,Home & Kitchen,550,355.92
+P064,Lamp Max,Home & Kitchen,700,411.43
+P065,Water Bottle Basic,Home & Kitchen,1590,953.11
+P066,Water Bottle Plus,Home & Kitchen,3700,2473.35
+P067,Water Bottle Pro,Home & Kitchen,1810,1068.54
+P068,Water Bottle Max,Home & Kitchen,2090,1294.9
+P069,Storage Box Basic,Home & Kitchen,1970,1127.66
+P070,Storage Box Plus,Home & Kitchen,690,403.23
+P071,Storage Box Pro,Home & Kitchen,1540,967.14
+P072,Storage Box Max,Home & Kitchen,3540,2119.72
+P073,Face Wash Basic,Beauty,1190,512.04
+P074,Face Wash Plus,Beauty,190,87.55
+P075,Face Wash Pro,Beauty,440,211.29
+P076,Face Wash Max,Beauty,1410,594.4
+P077,Serum Basic,Beauty,410,175.95
+P078,Serum Plus,Beauty,1380,579.07
+P079,Serum Pro,Beauty,1160,504.27
+P080,Serum Max,Beauty,940,401.16
+P081,Perfume Basic,Beauty,1240,573.25
+P082,Perfume Plus,Beauty,180,77.59
+P083,Perfume Pro,Beauty,780,352.75
+P084,Perfume Max,Beauty,1270,561.16
+P085,Hair Oil Basic,Beauty,1400,599.14
+P086,Hair Oil Plus,Beauty,1310,627.63
+P087,Hair Oil Pro,Beauty,1000,483.66
+P088,Hair Oil Max,Beauty,700,325.04
+P089,Sunscreen Basic,Beauty,160,69.4
+P090,Sunscreen Plus,Beauty,910,434.13
+P091,Sunscreen Pro,Beauty,1440,656.24
+P092,Sunscreen Max,Beauty,1310,617.72
+P093,Lipstick Basic,Beauty,1190,502.21
+P094,Lipstick Plus,Beauty,800,359.21
+P095,Lipstick Pro,Beauty,1210,552.0
+P096,Lipstick Max,Beauty,1260,608.41
+P097,Novel Basic,Books,490,338.49
+P098,Novel Plus,Books,490,329.9
+P099,Novel Pro,Books,430,304.67
+P100,Novel Max,Books,670,460.03
+P101,Notebook Set Basic,Books,330,217.29
+P102,Notebook Set Plus,Books,700,494.26
+P103,Notebook Set Pro,Books,800,547.8
+P104,Notebook Set Max,Books,610,376.44
+P105,Exam Guide Basic,Books,630,405.6
+P106,Exam Guide Plus,Books,710,431.96
+P107,Exam Guide Pro,Books,750,493.72
+P108,Exam Guide Max,Books,190,127.43
+P109,Comic Basic,Books,580,399.94
+P110,Comic Plus,Books,590,392.73
+P111,Comic Pro,Books,160,108.58
+P112,Comic Max,Books,790,544.59
+P113,Biography Basic,Books,120,81.44
+P114,Biography Plus,Books,290,205.55
+P115,Biography Pro,Books,140,86.37
+P116,Biography Max,Books,230,157.95
+P117,Planner Basic,Books,560,383.04
+P118,Planner Plus,Books,350,245.03
+P119,Planner Pro,Books,410,254.76
+P120,Planner Max,Books,640,424.4

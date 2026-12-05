@@ -1,0 +1,9 @@
+Column Name,B Null,A Null,Uniques,Datatype,Strip Space
+customer_id,0,0,2000,str,0
+name,0,0,383,str,0
+email,86,86,1914,str,0
+gender,0,0,3,str,0
+city,0,0,12,str,0
+state,0,0,10,str,0
+signup_date,0,0,687,datetime64[us],0
+customer_segment,0,0,4,str,0

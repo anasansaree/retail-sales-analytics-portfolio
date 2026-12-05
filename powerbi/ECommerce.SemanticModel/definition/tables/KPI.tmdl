@@ -1,0 +1,57 @@
+table KPI
+
+	measure 'Revenue' = CALCULATE(SUMX(order_items, order_items[quantity] * order_items[unit_price] * (1 - RELATED(orders[discount_pct]) / 100)), orders[order_status] = "Delivered")
+		formatString: \₹#,0
+
+	measure 'Total Cost' = CALCULATE(SUMX(order_items, order_items[quantity] * RELATED(products[cost_price])), orders[order_status] = "Delivered")
+		formatString: \₹#,0
+
+	measure 'Profit' = [Revenue] - [Total Cost]
+		formatString: \₹#,0
+
+	measure 'Profit Margin %' = DIVIDE([Profit], [Revenue])
+		formatString: 0.00%
+
+	measure 'Delivered Orders' = CALCULATE(DISTINCTCOUNT(order_items[order_id]), orders[order_status] = "Delivered")
+		formatString: #,0
+
+	measure 'Avg Order Value' = DIVIDE([Revenue], [Delivered Orders])
+		formatString: \₹#,0
+
+	measure 'Units Sold' = CALCULATE(SUM(order_items[quantity]), orders[order_status] = "Delivered")
+		formatString: #,0
+
+	measure 'Revenue LY' = CALCULATE([Revenue], SAMEPERIODLASTYEAR('Date'[Date]))
+		formatString: \₹#,0
+
+	measure 'YoY Growth %' = IF(NOT ISBLANK([Revenue LY]), DIVIDE([Revenue] - [Revenue LY], [Revenue LY]))
+		formatString: 0.00%
+
+	measure 'Total Orders' = DISTINCTCOUNT(order_items[order_id])
+		formatString: #,0
+
+	measure 'Cancel Rate %' = DIVIDE(CALCULATE([Total Orders], orders[order_status] = "Cancelled") + 0, [Total Orders])
+		formatString: 0.00%
+
+	measure 'Return Rate %' = VAR r = CALCULATE([Total Orders], orders[order_status] = "Returned") + 0 RETURN DIVIDE(r, r + [Delivered Orders])
+		formatString: 0.00%
+
+	measure 'Buyers' = CALCULATE(DISTINCTCOUNT(orders[customer_id]), orders[order_status] = "Delivered", order_items)
+		formatString: #,0
+
+	measure 'Repeat Rate %' = DIVIDE(COUNTROWS(FILTER(VALUES(customers[customer_id]), [Delivered Orders] >= 2)), COUNTROWS(FILTER(VALUES(customers[customer_id]), [Delivered Orders] >= 1)))
+		formatString: 0.00%
+
+	measure 'Avg Delivery Days' = AVERAGEX(FILTER(orders, NOT ISBLANK(orders[delivery_date])), DATEDIFF(orders[order_date], orders[delivery_date], DAY))
+		formatString: 0.00
+
+	column Value
+		dataType: int64
+		isHidden
+		isNameInferred
+		summarizeBy: none
+		sourceColumn: [Value]
+
+	partition KPI = calculated
+		mode: import
+		source = {0}

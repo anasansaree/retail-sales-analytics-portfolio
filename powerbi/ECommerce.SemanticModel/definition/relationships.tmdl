@@ -1,0 +1,16 @@
+relationship rel1
+	fromColumn: orders.customer_id
+	toColumn: customers.customer_id
+
+relationship rel2
+	fromColumn: order_items.order_id
+	toColumn: orders.order_id
+
+relationship rel3
+	fromColumn: order_items.product_id
+	toColumn: products.product_id
+
+relationship rel4
+	fromColumn: orders.order_date
+	toColumn: Date.Date
+

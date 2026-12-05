@@ -1,0 +1,36 @@
+table products
+
+	column product_id
+		dataType: string
+		summarizeBy: none
+		sourceColumn: product_id
+
+	column product_name
+		dataType: string
+		summarizeBy: none
+		sourceColumn: product_name
+
+	column category
+		dataType: string
+		summarizeBy: none
+		sourceColumn: category
+
+	column unit_price
+		dataType: double
+		summarizeBy: none
+		sourceColumn: unit_price
+
+	column cost_price
+		dataType: double
+		summarizeBy: none
+		sourceColumn: cost_price
+
+	partition products = m
+		mode: import
+		source =
+				let
+				    Source = PostgreSQL.Database(Server, Database),
+				    Data = Source{[Schema="public", Item="products"]}[Data],
+				    Typed = Table.TransformColumnTypes(Data, {{"product_id", type text}, {"product_name", type text}, {"category", type text}, {"unit_price", type number}, {"cost_price", type number}})
+				in
+				    Typed

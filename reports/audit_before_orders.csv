@@ -1,0 +1,8 @@
+Column Name,B Null,A Null,Uniques,Datatype,Strip Space
+order_id,0,0,9000,str,0
+customer_id,0,0,1681,str,0
+order_date,0,0,731,str,0
+delivery_date,706,698,737,str,0
+order_status,0,0,33,str,375
+payment_mode,0,0,15,str,311
+discount_pct,390,381,10,str,0

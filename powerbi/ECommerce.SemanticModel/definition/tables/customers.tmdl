@@ -1,0 +1,52 @@
+table customers
+
+	column customer_id
+		dataType: string
+		summarizeBy: none
+		sourceColumn: customer_id
+
+	column name
+		dataType: string
+		summarizeBy: none
+		sourceColumn: name
+
+	column email
+		dataType: string
+		summarizeBy: none
+		sourceColumn: email
+
+	column gender
+		dataType: string
+		summarizeBy: none
+		sourceColumn: gender
+
+	column city
+		dataType: string
+		summarizeBy: none
+		sourceColumn: city
+
+	column state
+		dataType: string
+		summarizeBy: none
+		sourceColumn: state
+
+	column signup_date
+		dataType: dateTime
+		formatString: dd-mmm-yyyy
+		summarizeBy: none
+		sourceColumn: signup_date
+
+	column customer_segment
+		dataType: string
+		summarizeBy: none
+		sourceColumn: customer_segment
+
+	partition customers = m
+		mode: import
+		source =
+				let
+				    Source = PostgreSQL.Database(Server, Database),
+				    Data = Source{[Schema="public", Item="customers"]}[Data],
+				    Typed = Table.TransformColumnTypes(Data, {{"customer_id", type text}, {"name", type text}, {"email", type text}, {"gender", type text}, {"city", type text}, {"state", type text}, {"signup_date", type date}, {"customer_segment", type text}})
+				in
+				    Typed

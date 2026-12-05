@@ -1,0 +1,6 @@
+Column Name,B Null,A Null,Uniques,Datatype,Strip Space
+order_item_id,0,0,16253,str,0
+order_id,0,0,9000,str,0
+product_id,0,0,359,str,321
+quantity,0,0,8,int64,0
+unit_price,461,455,99,float64,0

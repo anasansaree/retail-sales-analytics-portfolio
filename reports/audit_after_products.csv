@@ -1,0 +1,6 @@
+Column Name,B Null,A Null,Uniques,Datatype,Strip Space
+product_id,0,0,120,str,0
+product_name,0,0,120,str,0
+category,0,0,5,str,0
+unit_price,0,0,99,int64,0
+cost_price,0,0,120,float64,0
